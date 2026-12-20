@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI CyberDefense Lab · SOC-01</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="masthead"><div><h1>AI CyberDefense Lab</h1><p>EMSI · SOC-01 / RED-01</p></div><span class="connection" id="connection">Connexion…</span></header>
+  <main>
+    <div class="toolbar"><label>Exécution <select id="run"></select></label><button id="refresh" class="secondary">Actualiser</button><span id="notice" role="status" aria-live="polite"></span></div>
+    <nav aria-label="Sections SOC" id="tabs">
+      <button class="tab active" data-tab="overview">Vue SOC</button>
+      <button class="tab" data-tab="alerts">Alertes &amp; SOAR</button>
+      <button class="tab" data-tab="models">Modèles &amp; données</button>
+      <button class="tab" data-tab="robustness">Robustesse</button>
+      <button class="tab" data-tab="learning">Q-Learning</button>
+      <button class="tab" data-tab="audit">Journal d’audit</button>
+    </nav>
+    <section id="view" aria-live="polite"></section>
+  </main>
+  <dialog id="detail"><form method="dialog" class="dialog-head"><h2>Détail de l’alerte</h2><button class="secondary" aria-label="Fermer">Fermer</button></form><div id="detail-body"></div></dialog>
+  <footer>Laboratoire pédagogique · Observations synthétiques · Réponses simulées</footer>
+</body>
+</html>

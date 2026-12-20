@@ -1,0 +1,191 @@
+{
+    "episodes_train": 20000,
+    "episodes_test": 5000,
+    "alpha": 0.07,
+    "gamma": 0.95,
+    "epsilon": 0.2,
+    "comparison": {
+        "baseline": {
+            "average_reward": 1.052,
+            "missed_suspicious": 282,
+            "false_escalations": 474,
+            "investigations": 2541
+        },
+        "q_learning": {
+            "average_reward": 0.931,
+            "missed_suspicious": 246,
+            "false_escalations": 566,
+            "investigations": 3170
+        }
+    },
+    "policy": [
+        {
+            "gravity": 0,
+            "confidence": 0,
+            "cost": 0,
+            "evidence": 0,
+            "recommended_action": "analyze"
+        },
+        {
+            "gravity": 0,
+            "confidence": 0,
+            "cost": 0,
+            "evidence": 1,
+            "recommended_action": "ignore"
+        },
+        {
+            "gravity": 0,
+            "confidence": 0,
+            "cost": 0,
+            "evidence": 2,
+            "recommended_action": "escalate"
+        },
+        {
+            "gravity": 0,
+            "confidence": 0,
+            "cost": 1,
+            "evidence": 0,
+            "recommended_action": "ignore"
+        },
+        {
+            "gravity": 0,
+            "confidence": 0,
+            "cost": 1,
+            "evidence": 1,
+            "recommended_action": "ignore"
+        },
+        {
+            "gravity": 0,
+            "confidence": 0,
+            "cost": 1,
+            "evidence": 2,
+            "recommended_action": "ignore"
+        },
+        {
+            "gravity": 0,
+            "confidence": 1,
+            "cost": 0,
+            "evidence": 0,
+            "recommended_action": "analyze"
+        },
+        {
+            "gravity": 0,
+            "confidence": 1,
+            "cost": 0,
+            "evidence": 1,
+            "recommended_action": "ignore"
+        },
+        {
+            "gravity": 0,
+            "confidence": 1,
+            "cost": 0,
+            "evidence": 2,
+            "recommended_action": "escalate"
+        },
+        {
+            "gravity": 0,
+            "confidence": 1,
+            "cost": 1,
+            "evidence": 0,
+            "recommended_action": "analyze"
+        },
+        {
+            "gravity": 0,
+            "confidence": 1,
+            "cost": 1,
+            "evidence": 1,
+            "recommended_action": "ignore"
+        },
+        {
+            "gravity": 0,
+            "confidence": 1,
+            "cost": 1,
+            "evidence": 2,
+            "recommended_action": "escalate"
+        },
+        {
+            "gravity": 1,
+            "confidence": 0,
+            "cost": 0,
+            "evidence": 0,
+            "recommended_action": "analyze"
+        },
+        {
+            "gravity": 1,
+            "confidence": 0,
+            "cost": 0,
+            "evidence": 1,
+            "recommended_action": "ignore"
+        },
+        {
+            "gravity": 1,
+            "confidence": 0,
+            "cost": 0,
+            "evidence": 2,
+            "recommended_action": "escalate"
+        },
+        {
+            "gravity": 1,
+            "confidence": 0,
+            "cost": 1,
+            "evidence": 0,
+            "recommended_action": "analyze"
+        },
+        {
+            "gravity": 1,
+            "confidence": 0,
+            "cost": 1,
+            "evidence": 1,
+            "recommended_action": "ignore"
+        },
+        {
+            "gravity": 1,
+            "confidence": 0,
+            "cost": 1,
+            "evidence": 2,
+            "recommended_action": "escalate"
+        },
+        {
+            "gravity": 1,
+            "confidence": 1,
+            "cost": 0,
+            "evidence": 0,
+            "recommended_action": "escalate"
+        },
+        {
+            "gravity": 1,
+            "confidence": 1,
+            "cost": 0,
+            "evidence": 1,
+            "recommended_action": "escalate"
+        },
+        {
+            "gravity": 1,
+            "confidence": 1,
+            "cost": 0,
+            "evidence": 2,
+            "recommended_action": "escalate"
+        },
+        {
+            "gravity": 1,
+            "confidence": 1,
+            "cost": 1,
+            "evidence": 0,
+            "recommended_action": "escalate"
+        },
+        {
+            "gravity": 1,
+            "confidence": 1,
+            "cost": 1,
+            "evidence": 1,
+            "recommended_action": "ignore"
+        },
+        {
+            "gravity": 1,
+            "confidence": 1,
+            "cost": 1,
+            "evidence": 2,
+            "recommended_action": "escalate"
+        }
+    ]
+}

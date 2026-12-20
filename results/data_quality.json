@@ -1,0 +1,31 @@
+{
+    "rows_raw": 6530,
+    "duplicates_removed": 30,
+    "rows_clean": 6500,
+    "missing": {
+        "duration_s": 35,
+        "src_bytes": 35,
+        "dst_bytes": 35,
+        "failed_logins": 0,
+        "connections": 0,
+        "packets": 0,
+        "protocol": 0
+    },
+    "splits": {
+        "train": {
+            "total": 4000,
+            "normal": 3063,
+            "suspect": 937
+        },
+        "validation": {
+            "total": 1000,
+            "normal": 757,
+            "suspect": 243
+        },
+        "test": {
+            "total": 1500,
+            "normal": 1150,
+            "suspect": 350
+        }
+    }
+}

@@ -1,0 +1,5 @@
+# Preserve checked-in synthetic data bytes for SHA-256 verification on clone.
+/data/synthetic/*.csv -text
+*.py text eol=lf
+*.sh text eol=lf
+*.md text eol=lf

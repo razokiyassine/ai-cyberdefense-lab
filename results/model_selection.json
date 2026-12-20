@@ -1,0 +1,5 @@
+{
+    "model": "random_forest",
+    "criterion": "validation_f1",
+    "validation_f1": 0.8172888015717091
+}

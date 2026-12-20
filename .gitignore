@@ -1,0 +1,35 @@
+# Python environments and caches
+**/.venv*/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Locally generated data, models, logs and private material
+/soc/datasets/
+/soc/models/
+/soc/results/
+/soc/generated/
+/soc/logs/
+/soc/evidence/
+/redteam/results/
+/redteam/assistant/*.csv
+/redteam/assistant/*.joblib
+/redteam/scenarios/*.csv
+**/config/
+*.token
+*.sqlite3
+*.sqlite3-*
+*.pcap
+*.pcapng
+*.joblib
+*.pt
+*.keras
+*.arff
+*.tar.gz
+*.zip
+.env
+*.pem
+*.key
+
+# Preserve the two deliberately published, fully synthetic inputs
+!/data/synthetic/*.csv
